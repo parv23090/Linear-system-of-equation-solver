@@ -1,0 +1,43 @@
+#-----------------------------------------------------------
+# Vivado v2024.1.2 (64-bit)
+# SW Build 5164865 on Thu Sep  5 14:37:11 MDT 2024
+# IP Build 5164407 on Fri Sep  6 08:18:11 MDT 2024
+# SharedData Build 5164864 on Thu Sep 05 13:09:09 MDT 2024
+# Start of session at: Wed May  7 13:53:22 2025
+# Process ID: 9804
+# Current directory: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8804 C:\Users\parvj\OneDrive\Desktop\CO\CO_submission_group3\RISC_V_Single_Cycle 2\RISC_V_Single_Cycle\RISC_V_Single_Cycle.xpr
+# Log file: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/vivado.log
+# Journal file: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle\vivado.jou
+# Running On        :Rheagal
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :AMD Ryzen 7 7840HS w/ Radeon 780M Graphics     
+# CPU Frequency     :3793 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :16415 MB
+# Swap memory       :3892 MB
+# Total Virtual     :20307 MB
+# Available Virtual :7920 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.xpr}
+update_compile_order -fileset sources_1
+close_project
+open_project C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb.tcl
+run 3000ns
+close_sim
+launch_simulation
+source tb.tcl
+close_sim
+launch_simulation
+source tb.tcl
+run 3000ns
+close_sim
+launch_simulation
+source tb.tcl
+close_sim

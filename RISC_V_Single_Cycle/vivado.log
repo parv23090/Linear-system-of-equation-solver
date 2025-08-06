@@ -1,0 +1,1358 @@
+#-----------------------------------------------------------
+# Vivado v2024.1.2 (64-bit)
+# SW Build 5164865 on Thu Sep  5 14:37:11 MDT 2024
+# IP Build 5164407 on Fri Sep  6 08:18:11 MDT 2024
+# SharedData Build 5164864 on Thu Sep 05 13:09:09 MDT 2024
+# Start of session at: Wed May  7 13:53:22 2025
+# Process ID: 9804
+# Current directory: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8804 C:\Users\parvj\OneDrive\Desktop\CO\CO_submission_group3\RISC_V_Single_Cycle 2\RISC_V_Single_Cycle\RISC_V_Single_Cycle.xpr
+# Log file: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/vivado.log
+# Journal file: C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle\vivado.jou
+# Running On        :Rheagal
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :AMD Ryzen 7 7840HS w/ Radeon 780M Graphics     
+# CPU Frequency     :3793 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :16415 MB
+# Swap memory       :3892 MB
+# Total Virtual     :20307 MB
+# Available Virtual :7920 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle'
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/emb-plus-vpr-4616/1.0/board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.7 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.7/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc707/1.4/board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc709/1.8/board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.2/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_mpsoc:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_mpsoc/1.0/board.xml as part xczu19eg-ffvd1760-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_rfsoc/1.0/board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.2/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc706/1.4/board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.3 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.3/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.4/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.2/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.3/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.4/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1275/1.0/board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1285/1.0/board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/production/2.0/board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/production/2.0/board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.gen/sources_1'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/ALU_Control.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Control.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/ALU_Mux.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Mux.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/ALU_unit.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_unit.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/AND_logic.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/AND_logic.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Adder.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Adder.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Control_Unit.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Control_Unit_Top.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit_Top.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Core_Datapath.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Core_Datapath.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Data_Memory.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Data_Memory.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/ImmGen.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ImmGen.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Instruction_memory.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Instruction_memory.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/PC_Mux.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/PC_Mux.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Reg_File.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Reg_File.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/Result_Mux.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Result_Mux.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/pc.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/pc_plus_4.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc_plus_4.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/single_cycle_core.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_core.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/new/single_cycle_top.v', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_top.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/imports/memfiles/output.mem', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/imports/memfiles/output.mem'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/parvj/OneDrive/Desktop/CO/CO_submission_group3/RISC_V_Single_Cycle 2/RISC_V_Single_Cycle/RISC_V_Single_Cycle.srcs/sources_1/imports/memfiles/determinant.mem', nor could it be found using path 'C:/Users/Siddhant/Desktop/verilog/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/imports/memfiles/determinant.mem'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+open_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:08 . Memory (MB): peak = 1709.727 ; gain = 271.164
+update_compile_order -fileset sources_1
+close_project
+open_project C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.xpr
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor'
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/output.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/determinant.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/data_mem_init.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_behav -key {Behavioral:sim_1:Functional:tb} -tclbatch {tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Time = 0 | PC = 00000000 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 15000 | PC = 00000004 | MemWrite = 1 | Address = 0000002c | Data = 00000000
+Time = 25000 | PC = 00000008 | MemWrite = 1 | Address = 00000028 | Data = 00000000
+Time = 35000 | PC = 0000000c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 45000 | PC = 00000010 | MemWrite = 1 | Address = ffffffdc | Data = 00000000
+Time = 55000 | PC = 00000014 | MemWrite = 1 | Address = ffffffd8 | Data = 00000000
+Time = 65000 | PC = 00000018 | MemWrite = 1 | Address = ffffffec | Data = 00000000
+Time = 75000 | PC = 0000001c | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 85000 | PC = 00000020 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 95000 | PC = 00000024 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 105000 | PC = 00000028 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 115000 | PC = 0000002c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 125000 | PC = 00000030 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 135000 | PC = 00000034 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 145000 | PC = 00000038 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 155000 | PC = 0000003c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 165000 | PC = 00000040 | MemWrite = 0 | Address = 00000020 | Data = 00000000
+Time = 175000 | PC = 00000044 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 185000 | PC = 00000048 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 195000 | PC = 00000058 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 205000 | PC = 0000005c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 215000 | PC = 00000060 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 225000 | PC = 00000064 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 235000 | PC = 00000068 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 245000 | PC = 0000006c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 255000 | PC = 00000070 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 265000 | PC = 00000074 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 275000 | PC = 00000078 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 285000 | PC = 0000007c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 295000 | PC = 00000080 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 305000 | PC = 00000084 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 315000 | PC = 00000088 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 325000 | PC = 0000008c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 335000 | PC = 0000009c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 345000 | PC = 000000a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 355000 | PC = 000000a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 365000 | PC = 000000a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 375000 | PC = 000000ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 385000 | PC = 000000b0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 395000 | PC = 000000b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 405000 | PC = 000000b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 415000 | PC = 000000bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 425000 | PC = 000000c0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 435000 | PC = 000000c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 445000 | PC = 000000c8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 455000 | PC = 000000cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 465000 | PC = 000000d0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 475000 | PC = 000000d4 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 485000 | PC = 000000d8 | MemWrite = 1 | Address = ffffffe0 | Data = xxxxxxxx
+Time = 495000 | PC = 000000dc | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 505000 | PC = 000000e0 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 515000 | PC = 000000e4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 525000 | PC = 000000e8 | MemWrite = 1 | Address = ffffffec | Data = xxxxxxxx
+Time = 535000 | PC = 000000ec | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 545000 | PC = 000000f0 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 555000 | PC = 000000f4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 565000 | PC = 000000f8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 575000 | PC = 000000fc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 585000 | PC = 00000100 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 595000 | PC = 00000104 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 605000 | PC = 00000108 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 615000 | PC = 0000010c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 625000 | PC = 00000110 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 635000 | PC = 00000114 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 645000 | PC = 00000118 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 655000 | PC = 0000011c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 665000 | PC = 00000120 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 675000 | PC = 00000124 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 685000 | PC = 00000128 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 695000 | PC = 0000012c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 705000 | PC = 00000130 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 715000 | PC = 00000134 | MemWrite = 1 | Address = 0000002c | Data = 00000000
+Time = 725000 | PC = 00000138 | MemWrite = 1 | Address = 00000028 | Data = 00000000
+Time = 735000 | PC = 0000013c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 745000 | PC = 00000140 | MemWrite = 1 | Address = ffffffdc | Data = 00000000
+Time = 755000 | PC = 00000144 | MemWrite = 1 | Address = ffffffd8 | Data = 00000000
+Time = 765000 | PC = 00000148 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 775000 | PC = 0000014c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 785000 | PC = 00000158 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 795000 | PC = 0000015c | MemWrite = 1 | Address = ffffffec | Data = 00000000
+Time = 805000 | PC = 00000160 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 815000 | PC = 00000164 | MemWrite = 1 | Address = ffffffe8 | Data = 00000000
+Time = 825000 | PC = 00000168 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 835000 | PC = 0000016c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 845000 | PC = 0000017c | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 855000 | PC = 00000180 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 865000 | PC = 00000190 | MemWrite = 1 | Address = ffffffe4 | Data = 00000000
+Time = 875000 | PC = 00000194 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 885000 | PC = 00000198 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 895000 | PC = 000001a4 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 905000 | PC = 000001a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 915000 | PC = 000001c0 | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 925000 | PC = 000001c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 935000 | PC = 000001c8 | MemWrite = 0 | Address = 0000002c | Data = 00000000
+Time = 945000 | PC = 000001cc | MemWrite = 0 | Address = 00000028 | Data = 00000000
+Time = 955000 | PC = 000001d0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 965000 | PC = 000001d4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 975000 | PC = 000001d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 985000 | PC = 000001dc | MemWrite = 1 | Address = 0000005c | Data = 00000000
+Time = 995000 | PC = 000001e0 | MemWrite = 1 | Address = 00000058 | Data = 00000000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1709.727 ; gain = 0.000
+run 3000ns
+Time = 1005000 | PC = 000001e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1015000 | PC = 000001e8 | MemWrite = 1 | Address = ffffffbc | Data = 00000000
+Time = 1025000 | PC = 000001ec | MemWrite = 1 | Address = ffffffb8 | Data = 00000000
+Time = 1035000 | PC = 000001f0 | MemWrite = 1 | Address = ffffffb4 | Data = 00000000
+Time = 1045000 | PC = 000001f4 | MemWrite = 1 | Address = ffffffb0 | Data = 00000000
+Time = 1055000 | PC = 000001f8 | MemWrite = 1 | Address = ffffffac | Data = 00000000
+Time = 1065000 | PC = 000001fc | MemWrite = 1 | Address = ffffffa8 | Data = 00000000
+Time = 1075000 | PC = 00000200 | MemWrite = 1 | Address = ffffffa4 | Data = 00000000
+Time = 1085000 | PC = 00000204 | MemWrite = 1 | Address = ffffffa0 | Data = 00000000
+Time = 1095000 | PC = 00000208 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1105000 | PC = 0000020c | MemWrite = 0 | Address = ffffffac | Data = 00000000
+Time = 1115000 | PC = 00000210 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1125000 | PC = 00000214 | MemWrite = 1 | Address = ffffffec | Data = 00000000
+Time = 1135000 | PC = 00000218 | MemWrite = 0 | Address = ffffffa0 | Data = 00000000
+Time = 1145000 | PC = 0000021c | MemWrite = 0 | Address = ffffffa8 | Data = 00000000
+Time = 1155000 | PC = 00000220 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1165000 | PC = 00000224 | MemWrite = 1 | Address = ffffffe8 | Data = 00000000
+Time = 1175000 | PC = 00000228 | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 1185000 | PC = 0000022c | MemWrite = 0 | Address = ffffffe8 | Data = 00000000
+Time = 1195000 | PC = 00000230 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1205000 | PC = 00000234 | MemWrite = 1 | Address = ffffffe4 | Data = 00000000
+Time = 1215000 | PC = 00000238 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 1225000 | PC = 0000023c | MemWrite = 0 | Address = ffffffbc | Data = 00000000
+Time = 1235000 | PC = 00000240 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1245000 | PC = 00000244 | MemWrite = 1 | Address = ffffffe0 | Data = 00000000
+Time = 1255000 | PC = 00000248 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1265000 | PC = 0000024c | MemWrite = 0 | Address = ffffffb0 | Data = 00000000
+Time = 1275000 | PC = 00000250 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1285000 | PC = 00000254 | MemWrite = 1 | Address = ffffffdc | Data = 00000000
+Time = 1295000 | PC = 00000258 | MemWrite = 0 | Address = ffffffa4 | Data = 00000000
+Time = 1305000 | PC = 0000025c | MemWrite = 0 | Address = ffffffa8 | Data = 00000000
+Time = 1315000 | PC = 00000260 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1325000 | PC = 00000264 | MemWrite = 1 | Address = ffffffd8 | Data = 00000000
+Time = 1335000 | PC = 00000268 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 1345000 | PC = 0000026c | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 1355000 | PC = 00000270 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1365000 | PC = 00000274 | MemWrite = 1 | Address = ffffffd4 | Data = 00000000
+Time = 1375000 | PC = 00000278 | MemWrite = 0 | Address = ffffffb8 | Data = 00000000
+Time = 1385000 | PC = 0000027c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1395000 | PC = 00000280 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 1405000 | PC = 00000284 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1415000 | PC = 00000288 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1425000 | PC = 0000028c | MemWrite = 1 | Address = ffffffd0 | Data = 00000000
+Time = 1435000 | PC = 00000290 | MemWrite = 0 | Address = ffffffa0 | Data = 00000000
+Time = 1445000 | PC = 00000294 | MemWrite = 0 | Address = ffffffb0 | Data = 00000000
+Time = 1455000 | PC = 00000298 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1465000 | PC = 0000029c | MemWrite = 1 | Address = ffffffcc | Data = 00000000
+Time = 1475000 | PC = 000002a0 | MemWrite = 0 | Address = ffffffa4 | Data = 00000000
+Time = 1485000 | PC = 000002a4 | MemWrite = 0 | Address = ffffffac | Data = 00000000
+Time = 1495000 | PC = 000002a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1505000 | PC = 000002ac | MemWrite = 1 | Address = ffffffc8 | Data = 00000000
+Time = 1515000 | PC = 000002b0 | MemWrite = 0 | Address = ffffffcc | Data = 00000000
+Time = 1525000 | PC = 000002b4 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 1535000 | PC = 000002b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1545000 | PC = 000002bc | MemWrite = 1 | Address = ffffffc4 | Data = 00000000
+Time = 1555000 | PC = 000002c0 | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 1565000 | PC = 000002c4 | MemWrite = 0 | Address = ffffffb4 | Data = 00000000
+Time = 1575000 | PC = 000002c8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1585000 | PC = 000002cc | MemWrite = 1 | Address = ffffffc0 | Data = 00000000
+Time = 1595000 | PC = 000002d0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 1605000 | PC = 000002d4 | MemWrite = 0 | Address = ffffffd0 | Data = 00000000
+Time = 1615000 | PC = 000002d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1625000 | PC = 000002dc | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 1635000 | PC = 000002e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1645000 | PC = 000002e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1655000 | PC = 000002e8 | MemWrite = 0 | Address = 0000005c | Data = 00000000
+Time = 1665000 | PC = 000002ec | MemWrite = 0 | Address = 00000058 | Data = 00000000
+Time = 1675000 | PC = 000002f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1685000 | PC = 000002f4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1695000 | PC = 000002f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1705000 | PC = 000002fc | MemWrite = 1 | Address = 0000006c | Data = 00000000
+Time = 1715000 | PC = 00000300 | MemWrite = 1 | Address = 00000068 | Data = 00000000
+Time = 1725000 | PC = 00000304 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1735000 | PC = 00000308 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1745000 | PC = 0000030c | MemWrite = 1 | Address = ffffffec | Data = 00000000
+Time = 1755000 | PC = 00000310 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1765000 | PC = 00000314 | MemWrite = 1 | Address = ffffffe8 | Data = 00000000
+Time = 1775000 | PC = 00000318 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1785000 | PC = 0000031c | MemWrite = 1 | Address = ffffffe4 | Data = 00000000
+Time = 1795000 | PC = 00000320 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1805000 | PC = 00000324 | MemWrite = 1 | Address = ffffffe0 | Data = 00000000
+Time = 1815000 | PC = 00000328 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1825000 | PC = 0000032c | MemWrite = 1 | Address = ffffffdc | Data = 00000000
+Time = 1835000 | PC = 00000330 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1845000 | PC = 00000334 | MemWrite = 1 | Address = ffffffd8 | Data = 00000000
+Time = 1855000 | PC = 00000338 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1865000 | PC = 0000033c | MemWrite = 1 | Address = ffffffd4 | Data = 00000000
+Time = 1875000 | PC = 00000340 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1885000 | PC = 00000344 | MemWrite = 1 | Address = ffffffd0 | Data = 00000000
+Time = 1895000 | PC = 00000348 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1905000 | PC = 0000034c | MemWrite = 1 | Address = ffffffcc | Data = 00000000
+Time = 1915000 | PC = 00000350 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1925000 | PC = 00000354 | MemWrite = 1 | Address = ffffffc8 | Data = 00000000
+Time = 1935000 | PC = 00000358 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1945000 | PC = 0000035c | MemWrite = 1 | Address = ffffffc4 | Data = 00000000
+Time = 1955000 | PC = 00000360 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1965000 | PC = 00000364 | MemWrite = 1 | Address = ffffffc0 | Data = 00000000
+Time = 1975000 | PC = 00000368 | MemWrite = 0 | Address = ffffffcc | Data = 00000000
+Time = 1985000 | PC = 0000036c | MemWrite = 1 | Address = 00000000 | Data = 00000000
+Time = 1995000 | PC = 00000370 | MemWrite = 0 | Address = ffffffd0 | Data = 00000000
+Time = 2005000 | PC = 00000374 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2015000 | PC = 00000378 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2025000 | PC = 0000037c | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 2035000 | PC = 00000380 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2045000 | PC = 00000384 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2055000 | PC = 00000388 | MemWrite = 0 | Address = ffffffe8 | Data = 00000000
+Time = 2065000 | PC = 0000038c | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2075000 | PC = 00000390 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2085000 | PC = 00000394 | MemWrite = 1 | Address = ffffffbc | Data = 00000000
+Time = 2095000 | PC = 00000398 | MemWrite = 0 | Address = ffffffbc | Data = 00000000
+Time = 2105000 | PC = 0000039c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2115000 | PC = 000003a8 | MemWrite = 0 | Address = ffffffcc | Data = 00000000
+Time = 2125000 | PC = 000003ac | MemWrite = 1 | Address = 00000000 | Data = 00000000
+Time = 2135000 | PC = 000003b0 | MemWrite = 0 | Address = ffffffd0 | Data = 00000000
+Time = 2145000 | PC = 000003b4 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2155000 | PC = 000003b8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2165000 | PC = 000003bc | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 2175000 | PC = 000003c0 | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2185000 | PC = 000003c4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2195000 | PC = 000003c8 | MemWrite = 0 | Address = ffffffe8 | Data = 00000000
+Time = 2205000 | PC = 000003cc | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2215000 | PC = 000003d0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2225000 | PC = 000003d4 | MemWrite = 1 | Address = ffffffb8 | Data = 00000000
+Time = 2235000 | PC = 000003d8 | MemWrite = 0 | Address = ffffffcc | Data = 00000000
+Time = 2245000 | PC = 000003dc | MemWrite = 1 | Address = 00000000 | Data = 00000000
+Time = 2255000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2265000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2275000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2285000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2295000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2305000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2315000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2325000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2335000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2345000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2355000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2365000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2375000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2385000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2395000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2405000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2415000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2425000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2435000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2445000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2455000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2465000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2475000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2485000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2495000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2505000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2515000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2525000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2535000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2545000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2555000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2565000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2575000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2585000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2595000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2605000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2615000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2625000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2635000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2645000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2655000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2665000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2675000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2685000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2695000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2705000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2715000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2725000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2735000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2745000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2755000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2765000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2775000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2785000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2795000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2805000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2815000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2825000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2835000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2845000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2855000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2865000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2875000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2885000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2895000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 2905000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 2915000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 2925000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 2935000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2945000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2955000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 2965000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 2975000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 2985000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 2995000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3005000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3015000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3025000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3035000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3045000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3055000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3065000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3075000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3085000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3095000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3105000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3115000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3125000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3135000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3145000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3155000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3165000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3175000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3185000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3195000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3205000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3215000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3225000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3235000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3245000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3255000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3265000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3275000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3285000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3295000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3305000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3315000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3325000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3335000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3345000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3355000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3365000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3375000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3385000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3395000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3405000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3415000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3425000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3435000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3445000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3455000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3465000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3475000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3485000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3495000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3505000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3515000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3525000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3535000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3545000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3555000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3565000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3575000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3585000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3595000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3605000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3615000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3625000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3635000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3645000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3655000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3665000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3675000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3685000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3695000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3705000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3715000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3725000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3735000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3745000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3755000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3765000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3775000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3785000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3795000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3805000 | PC = 800003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3815000 | PC = 800003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3825000 | PC = 800003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3835000 | PC = 80000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3845000 | PC = 80000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3855000 | PC = 000003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3865000 | PC = 000003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3875000 | PC = 000003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3885000 | PC = 000003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3895000 | PC = 000003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 3905000 | PC = 000003f4 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 3915000 | PC = 000003f8 | MemWrite = 0 | Address = ffffffc8 | Data = 00000000
+Time = 3925000 | PC = 000003fc | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 3935000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3945000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3955000 | PC = 800003e0 | MemWrite = 0 | Address = ffffffc0 | Data = 00000000
+Time = 3965000 | PC = 800003e4 | MemWrite = 0 | Address = ffffffd4 | Data = 00000000
+Time = 3975000 | PC = 800003e8 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 3985000 | PC = 800003ec | MemWrite = 0 | Address = ffffffc4 | Data = 00000000
+Time = 3995000 | PC = 800003f0 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+$finish called at time : 4 us : File "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sim_1/new/tb.v" Line 74
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/output.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/determinant.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/data_mem_init.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/AND_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AND_logic
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control_Unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control_Unit_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Core_Datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Core_Datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ImmGen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ImmGen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Instruction_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_Mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/PC_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Reg_File.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Reg_File
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Result_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Result_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc_plus_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_plus_4
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module single_cycle_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module single_cycle_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sim_1/new/tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.Control_Unit
+Compiling module xil_defaultlib.ALU_Control
+Compiling module xil_defaultlib.Control_Unit_Top
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.pc_plus_4
+Compiling module xil_defaultlib.Adder
+Compiling module xil_defaultlib.AND_logic
+Compiling module xil_defaultlib.PC_Mux
+Compiling module xil_defaultlib.Reg_File
+Compiling module xil_defaultlib.ImmGen
+Compiling module xil_defaultlib.ALU_Mux
+Compiling module xil_defaultlib.ALU_unit
+Compiling module xil_defaultlib.Result_Mux
+Compiling module xil_defaultlib.Core_Datapath
+Compiling module xil_defaultlib.single_cycle_core
+Compiling module xil_defaultlib.Instruction_Mem
+Compiling module xil_defaultlib.Data_Memory
+Compiling module xil_defaultlib.single_cycle_top
+Compiling module xil_defaultlib.tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_behav -key {Behavioral:sim_1:Functional:tb} -tclbatch {tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Time = 0 | PC = 00000000 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 15000 | PC = 00000004 | MemWrite = 1 | Address = 0000002c | Data = 00000000
+Time = 25000 | PC = 00000008 | MemWrite = 1 | Address = 00000028 | Data = 00000000
+Time = 35000 | PC = 0000000c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 45000 | PC = 00000010 | MemWrite = 1 | Address = ffffffdc | Data = 00000000
+Time = 55000 | PC = 00000014 | MemWrite = 1 | Address = ffffffd8 | Data = 00000000
+Time = 65000 | PC = 00000018 | MemWrite = 1 | Address = ffffffec | Data = 00000000
+Time = 75000 | PC = 0000001c | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 85000 | PC = 00000020 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 95000 | PC = 00000024 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 105000 | PC = 00000028 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 115000 | PC = 0000002c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 125000 | PC = 00000030 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 135000 | PC = 00000034 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 145000 | PC = 00000038 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 155000 | PC = 0000003c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 165000 | PC = 00000040 | MemWrite = 0 | Address = 00000020 | Data = 00000000
+Time = 175000 | PC = 00000044 | MemWrite = 0 | Address = ffffffdc | Data = 00000000
+Time = 185000 | PC = 00000048 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 195000 | PC = 00000058 | MemWrite = 0 | Address = ffffffd8 | Data = 00000000
+Time = 205000 | PC = 0000005c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 215000 | PC = 0000006c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 225000 | PC = 00000070 | MemWrite = 1 | Address = ffffffe0 | Data = 00000000
+Time = 235000 | PC = 00000074 | MemWrite = 0 | Address = 00000020 | Data = 00000000
+Time = 245000 | PC = 00000078 | MemWrite = 0 | Address = ffffffec | Data = 00000000
+Time = 255000 | PC = 0000007c | MemWrite = 0 | Address = ffffffe8 | Data = 00000000
+Time = 265000 | PC = 00000080 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 275000 | PC = 00000084 | MemWrite = 1 | Address = ffffffec | Data = xxxxxxxx
+Time = 285000 | PC = 00000088 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 295000 | PC = 0000008c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 305000 | PC = 00000090 | MemWrite = 1 | Address = ffffffe0 | Data = 00000000
+Time = 315000 | PC = 00000094 | MemWrite = 0 | Address = ffffffe0 | Data = 00000000
+Time = 325000 | PC = 00000098 | MemWrite = 0 | Address = ffffffe4 | Data = 00000000
+Time = 335000 | PC = 0000009c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 345000 | PC = X00000XX | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 355000 | PC = xxxxxxxx | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 1709.727 ; gain = 0.000
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/output.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/determinant.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/data_mem_init.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_behav -key {Behavioral:sim_1:Functional:tb} -tclbatch {tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Time = 0 | PC = 00000000 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 15000 | PC = 00000004 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 25000 | PC = 00000008 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 35000 | PC = 0000000c | MemWrite = 0 | Address = 00000130 | Data = 00000000
+Time = 45000 | PC = 00000010 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 55000 | PC = 00000014 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 65000 | PC = 00000018 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 75000 | PC = 0000001c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 85000 | PC = 00000020 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 95000 | PC = 00000024 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 105000 | PC = 00000028 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 115000 | PC = 0000002c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 125000 | PC = 00000030 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 135000 | PC = 00000034 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 145000 | PC = 00000038 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 155000 | PC = 0000003c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 165000 | PC = 00000040 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 175000 | PC = 00000044 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 185000 | PC = 00000048 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 195000 | PC = 0000004c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 205000 | PC = 00000050 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 215000 | PC = 00000054 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 225000 | PC = 00000058 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 235000 | PC = 0000005c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 245000 | PC = 00000060 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 255000 | PC = 00000064 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 265000 | PC = 00000068 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 275000 | PC = 0000006c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 285000 | PC = 00000070 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 295000 | PC = 00000074 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 305000 | PC = 00000078 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 315000 | PC = 0000007c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 325000 | PC = 00000080 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 335000 | PC = 00000084 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 345000 | PC = 00000088 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 355000 | PC = 0000008c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 365000 | PC = 00000090 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 375000 | PC = 00000094 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 385000 | PC = 00000098 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 395000 | PC = 0000009c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 405000 | PC = 000000a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 415000 | PC = 000000a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 425000 | PC = 000000a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 435000 | PC = 000000ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 445000 | PC = 000000b0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 455000 | PC = 000000b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 465000 | PC = 000000b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 475000 | PC = 000000bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 485000 | PC = 000000c0 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 495000 | PC = 000000c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 505000 | PC = 000000c8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 515000 | PC = 000000cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 525000 | PC = 000000d0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 535000 | PC = 000000d4 | MemWrite = 0 | Address = 00000130 | Data = 00000000
+Time = 545000 | PC = 000000d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 555000 | PC = 000000dc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 565000 | PC = 000000e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 575000 | PC = 000000e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 585000 | PC = 000000e8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 595000 | PC = 000000ec | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 605000 | PC = 000000f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 615000 | PC = 000000f4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 625000 | PC = 000000f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 635000 | PC = 000000fc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 645000 | PC = 00000100 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 655000 | PC = 00000104 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 665000 | PC = 00000108 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 675000 | PC = 0000010c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 685000 | PC = 00000110 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 695000 | PC = 00000114 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 705000 | PC = 00000118 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 715000 | PC = 0000011c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 725000 | PC = 00000120 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 735000 | PC = 00000124 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 745000 | PC = 00000128 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 755000 | PC = 0000012c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 765000 | PC = 00000130 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 775000 | PC = 00000134 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 785000 | PC = 00000138 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 795000 | PC = 0000013c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 805000 | PC = 00000140 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 815000 | PC = 00000144 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 825000 | PC = 00000148 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 835000 | PC = 0000014c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 845000 | PC = 00000150 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 855000 | PC = 00000154 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 865000 | PC = 00000158 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 875000 | PC = 0000015c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 885000 | PC = 00000160 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 895000 | PC = 00000164 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 905000 | PC = 00000168 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 915000 | PC = 0000016c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 925000 | PC = 00000170 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 935000 | PC = 00000174 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 945000 | PC = 00000178 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 955000 | PC = 0000017c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 965000 | PC = 00000180 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 975000 | PC = 00000184 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 985000 | PC = 00000188 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 995000 | PC = 0000018c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+run 3000ns
+Time = 1005000 | PC = 00000190 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1015000 | PC = 00000194 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1025000 | PC = 00000198 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1035000 | PC = 0000019c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1045000 | PC = 000001a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1055000 | PC = 000001a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1065000 | PC = 000001a8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 1075000 | PC = 000001ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1085000 | PC = 000001b0 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 1095000 | PC = 000001b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1105000 | PC = 000001b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1115000 | PC = 000001bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1125000 | PC = 000001c0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1135000 | PC = 000001c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1145000 | PC = 000001c8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1155000 | PC = 000001cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1165000 | PC = 000001d0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1175000 | PC = 000001d4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1185000 | PC = 000001d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1195000 | PC = 000001dc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1205000 | PC = 000001e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1215000 | PC = 000001e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1225000 | PC = 000001e8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1235000 | PC = 000001ec | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1245000 | PC = 000001f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1255000 | PC = 000001f4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1265000 | PC = 000001f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1275000 | PC = 000001fc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1285000 | PC = 00000200 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1295000 | PC = 00000204 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1305000 | PC = 00000208 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1315000 | PC = 0000020c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1325000 | PC = 00000210 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1335000 | PC = 00000214 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1345000 | PC = 00000218 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1355000 | PC = 0000021c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1365000 | PC = 00000220 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1375000 | PC = 00000224 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1385000 | PC = 00000228 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1395000 | PC = 0000022c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1405000 | PC = 00000230 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1415000 | PC = 00000234 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1425000 | PC = 00000238 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1435000 | PC = 0000023c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1445000 | PC = 00000240 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1455000 | PC = 00000244 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1465000 | PC = 00000248 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1475000 | PC = 0000024c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1485000 | PC = 00000250 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1495000 | PC = 00000254 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1505000 | PC = 00000258 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1515000 | PC = 0000025c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1525000 | PC = 00000260 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1535000 | PC = 00000264 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1545000 | PC = 00000268 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1555000 | PC = 0000026c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1565000 | PC = 00000270 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1575000 | PC = 00000274 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1585000 | PC = 00000278 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1595000 | PC = 0000027c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1605000 | PC = 00000280 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1615000 | PC = 00000284 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1625000 | PC = 00000288 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1635000 | PC = 0000028c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1645000 | PC = 00000290 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1655000 | PC = 00000294 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1665000 | PC = 00000298 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1675000 | PC = 0000029c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1685000 | PC = 000002a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1695000 | PC = 000002a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1705000 | PC = 000002a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1715000 | PC = 000002ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1725000 | PC = 000002b0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1735000 | PC = 000002b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1745000 | PC = 000002b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1755000 | PC = 000002bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1765000 | PC = 000002c0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1775000 | PC = 000002c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1785000 | PC = 000002c8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 1795000 | PC = 000002cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1805000 | PC = 000002d0 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 1815000 | PC = 000002d4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1825000 | PC = 000002d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1835000 | PC = 000002dc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1845000 | PC = 000002e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1855000 | PC = 000002e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1865000 | PC = 000002e8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1875000 | PC = 000002ec | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1885000 | PC = 000002f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1895000 | PC = 000002f4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1905000 | PC = 000002f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1915000 | PC = 000002fc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1925000 | PC = 00000300 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1935000 | PC = 00000304 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1945000 | PC = 00000308 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1955000 | PC = 0000030c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1965000 | PC = 00000310 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1975000 | PC = 00000314 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1985000 | PC = 00000318 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 1995000 | PC = 0000031c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2005000 | PC = 00000320 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2015000 | PC = 00000324 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2025000 | PC = 00000328 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2035000 | PC = 0000032c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2045000 | PC = 00000330 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2055000 | PC = 00000334 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2065000 | PC = 00000338 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2075000 | PC = 0000033c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2085000 | PC = 00000340 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2095000 | PC = 00000344 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2105000 | PC = 00000348 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2115000 | PC = 0000034c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2125000 | PC = 00000350 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2135000 | PC = 00000354 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2145000 | PC = 00000358 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2155000 | PC = 0000035c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2165000 | PC = 00000360 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2175000 | PC = 00000364 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2185000 | PC = 00000368 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2195000 | PC = 0000036c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2205000 | PC = 00000370 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2215000 | PC = 00000374 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2225000 | PC = 00000378 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2235000 | PC = 0000037c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2245000 | PC = 00000380 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2255000 | PC = 00000384 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2265000 | PC = 00000388 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2275000 | PC = 0000038c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2285000 | PC = 00000390 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2295000 | PC = 00000394 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2305000 | PC = 00000398 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2315000 | PC = 0000039c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2325000 | PC = 000003a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2335000 | PC = 000003a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2345000 | PC = 000003a8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2355000 | PC = 000003ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2365000 | PC = 000003b0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2375000 | PC = 000003b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2385000 | PC = 000003b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2395000 | PC = 000003bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2405000 | PC = 000003c0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2415000 | PC = 000003c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2425000 | PC = 000003c8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2435000 | PC = 000003cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2445000 | PC = 000003d0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2455000 | PC = 000003d4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2465000 | PC = 000003d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2475000 | PC = 000003dc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2485000 | PC = 000003e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2495000 | PC = 000003e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2505000 | PC = 000003e8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2515000 | PC = 000003ec | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2525000 | PC = 000003f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2535000 | PC = 000003f4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2545000 | PC = 000003f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2555000 | PC = 000003fc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2565000 | PC = 00000400 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2575000 | PC = 00000404 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2585000 | PC = 00000408 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2595000 | PC = 0000040c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2605000 | PC = 00000410 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2615000 | PC = 00000414 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2625000 | PC = 00000418 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2635000 | PC = 0000041c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2645000 | PC = 00000420 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2655000 | PC = 00000424 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2665000 | PC = 00000428 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2675000 | PC = 0000042c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2685000 | PC = 00000430 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2695000 | PC = 00000434 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2705000 | PC = 00000438 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2715000 | PC = 0000043c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2725000 | PC = 00000440 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2735000 | PC = 00000444 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2745000 | PC = 00000448 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2755000 | PC = 0000044c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2765000 | PC = 00000450 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 2775000 | PC = 00000454 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2785000 | PC = 00000458 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2795000 | PC = 0000045c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2805000 | PC = 00000460 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2815000 | PC = 00000464 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2825000 | PC = 00000468 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2835000 | PC = 0000046c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2845000 | PC = 00000470 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2855000 | PC = 00000474 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2865000 | PC = 00000478 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2875000 | PC = 0000047c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2885000 | PC = 00000480 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 2895000 | PC = 00000484 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2905000 | PC = 00000488 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2915000 | PC = 0000048c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2925000 | PC = 00000490 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2935000 | PC = 00000494 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2945000 | PC = 00000498 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2955000 | PC = 0000049c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2965000 | PC = 000004a0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2975000 | PC = 000004a4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 2985000 | PC = 000004a8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 2995000 | PC = 000004ac | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3005000 | PC = 000004b0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3015000 | PC = 000004b4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3025000 | PC = 000004b8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3035000 | PC = 000004bc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3045000 | PC = 000004c0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3055000 | PC = 000004c4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3065000 | PC = 000004c8 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 3075000 | PC = 000004cc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3085000 | PC = 000004d0 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 3095000 | PC = 000004d4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3105000 | PC = 000004d8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3115000 | PC = 000004dc | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3125000 | PC = 000004e0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3135000 | PC = 000004e4 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3145000 | PC = 000004e8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3155000 | PC = 000004ec | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3165000 | PC = 000004f0 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3175000 | PC = 000004f4 | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 3185000 | PC = 000004f8 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3195000 | PC = 000004fc | MemWrite = 0 | Address = xxxxxxxx | Data = 00000000
+Time = 3205000 | PC = 00000500 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3215000 | PC = 00000504 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3225000 | PC = 00000508 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3235000 | PC = 0000050c | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3245000 | PC = 00000510 | MemWrite = 0 | Address = 00000000 | Data = 00000000
+Time = 3255000 | PC = 00000514 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3265000 | PC = 00000518 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3275000 | PC = 0000051c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3285000 | PC = 00000520 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3295000 | PC = 00000524 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3305000 | PC = 00000528 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3315000 | PC = 0000052c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3325000 | PC = 00000530 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3335000 | PC = 00000534 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3345000 | PC = 00000538 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3355000 | PC = 0000053c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3365000 | PC = 00000540 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3375000 | PC = 00000544 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3385000 | PC = 00000548 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3395000 | PC = 0000054c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3405000 | PC = 00000550 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3415000 | PC = 00000554 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3425000 | PC = 00000558 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3435000 | PC = 0000055c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3445000 | PC = 00000560 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3455000 | PC = 00000564 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3465000 | PC = 00000568 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3475000 | PC = 0000056c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3485000 | PC = 00000570 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3495000 | PC = 00000574 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3505000 | PC = 00000578 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3515000 | PC = 0000057c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3525000 | PC = 00000580 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3535000 | PC = 00000584 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3545000 | PC = 00000588 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3555000 | PC = 0000058c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3565000 | PC = 00000590 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3575000 | PC = 00000594 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3585000 | PC = 00000598 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3595000 | PC = 0000059c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3605000 | PC = 000005a0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3615000 | PC = 000005a4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3625000 | PC = 000005a8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3635000 | PC = 000005ac | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3645000 | PC = 000005b0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3655000 | PC = 000005b4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3665000 | PC = 000005b8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3675000 | PC = 000005bc | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3685000 | PC = 000005c0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3695000 | PC = 000005c4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3705000 | PC = 000005c8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3715000 | PC = 000005cc | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3725000 | PC = 000005d0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3735000 | PC = 000005d4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3745000 | PC = 000005d8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3755000 | PC = 000005dc | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3765000 | PC = 000005e0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3775000 | PC = 000005e4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3785000 | PC = 000005e8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3795000 | PC = 000005ec | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3805000 | PC = 000005f0 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3815000 | PC = 000005f4 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3825000 | PC = 000005f8 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3835000 | PC = 000005fc | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3845000 | PC = 00000600 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3855000 | PC = 00000604 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3865000 | PC = 00000608 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3875000 | PC = 0000060c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3885000 | PC = 00000610 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3895000 | PC = 00000614 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3905000 | PC = 00000618 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3915000 | PC = 0000061c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3925000 | PC = 00000620 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3935000 | PC = 00000624 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3945000 | PC = 00000628 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3955000 | PC = 0000062c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3965000 | PC = 00000630 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3975000 | PC = 00000634 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3985000 | PC = 00000638 | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 3995000 | PC = 0000063c | MemWrite = 0 | Address = xxxxxxxx | Data = xxxxxxxx
+$finish called at time : 4 us : File "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sim_1/new/tb.v" Line 73
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+ERROR: [Common 17-180] Spawn failed: No error
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/output.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/determinant.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim/data_mem_init.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ALU_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/AND_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AND_logic
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control_Unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Control_Unit_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control_Unit_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Core_Datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Core_Datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/ImmGen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ImmGen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Instruction_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_Mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/PC_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Reg_File.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Reg_File
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/Result_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Result_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/pc_plus_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_plus_4
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module single_cycle_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module single_cycle_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sim_1/new/tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.Control_Unit
+Compiling module xil_defaultlib.ALU_Control
+Compiling module xil_defaultlib.Control_Unit_Top
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.pc_plus_4
+Compiling module xil_defaultlib.Adder
+Compiling module xil_defaultlib.AND_logic
+Compiling module xil_defaultlib.PC_Mux
+Compiling module xil_defaultlib.Reg_File
+Compiling module xil_defaultlib.ImmGen
+Compiling module xil_defaultlib.ALU_Mux
+Compiling module xil_defaultlib.ALU_unit
+Compiling module xil_defaultlib.Result_Mux
+Compiling module xil_defaultlib.Core_Datapath
+Compiling module xil_defaultlib.single_cycle_core
+Compiling module xil_defaultlib.Instruction_Mem
+Compiling module xil_defaultlib.Data_Memory
+Compiling module xil_defaultlib.single_cycle_top
+Compiling module xil_defaultlib.tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_behav -key {Behavioral:sim_1:Functional:tb} -tclbatch {tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: File soleqn.mem referenced on C:/Users/parvj/OneDrive/Desktop/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor/Single_Cycle_riscv_processor.srcs/sources_1/new/single_cycle_top.v at line 61 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+Time = 0 | PC = 00000000 | MemWrite = x | Address = xxxxxxxx | Data = xxxxxxxx
+Time = 15000 | PC = xxxxxxxx | MemWrite = x | Address = xxxxxxxx | Data = xxxxxxxx
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1709.727 ; gain = 0.000
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Instruction_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\single_cycle_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sources_1\new\Data_Memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\parvj\OneDrive\Desktop\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor\Single_Cycle_riscv_processor.srcs\sim_1\new\tb.v:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed May  7 14:14:48 2025...
